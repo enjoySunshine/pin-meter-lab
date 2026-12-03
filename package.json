@@ -1,0 +1,13 @@
+{
+  "name": "pin-meter-lab",
+  "version": "1.0.0",
+  "description": "Read pins on a wall chart in meter-board coordinates",
+  "main": "index.js",
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "dependencies": {
+    "@turf/clone": "7.5.1",
+    "@turf/helpers": "7.5.1",
+    "@turf/meta": "7.5.1"
+  }
+}
